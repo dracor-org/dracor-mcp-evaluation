@@ -12,7 +12,7 @@ This directory contains the documentation, curated benchmark data, scripts, and 
 
 Please cite the article (see above). To cite this documentation specifically:
 
-Trilcke, P., Börner, I., Sluyter-Gäthje, H., Skorinkin, D., Fischer, F., & Milling, C. (2026).
+Trilcke, P., Börner, I., Sluyter-Gäthje, H., Skorinkin, D., Fischer, F., & Milling, C. (2027).
 dracor-mcp-evaluation: Documentation and Data for “Agentic DraCor” (Version v1.0.0) [Data set]. Zenodo.
 https://doi.org/10.5281/zenodo.25464046
 
