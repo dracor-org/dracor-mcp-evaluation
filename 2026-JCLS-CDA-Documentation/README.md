@@ -2,9 +2,21 @@
 
 This directory contains the documentation, curated benchmark data, scripts, and experimental results accompanying the article
 
-> **Agentic DraCor. Implementing and Evaluating MCP-Enabled Tool Use for Humanities Data**  
+> **Agentic DraCor. Implementing and Evaluating MCP-Enabled Tool-Use for Humanities Data**  
 > Peer Trilcke, Ingo Börner, Henny Sluyter-Gäthje, Daniil Skorinkin, Frank Fischer, Carsten Milling  
-> *Journal of Computational Literary Studies*, Special Issue (CDA Workshop)
+> *Journal of Computational Literary Studies* 6 (2), 2027: Special Issue “Computational Drama Analysis”. https://doi.org/10.48694/jcls.6215
+
+---
+
+## How to cite
+
+Please cite the article (see above). To cite this documentation specifically:
+
+Trilcke, P., Börner, I., Sluyter-Gäthje, H., Skorinkin, D., Fischer, F., & Milling, C. (2026).
+dracor-mcp-evaluation: Documentation and Data for “Agentic DraCor” (Version v1.0.0) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.25464046
+
+This archived version corresponds to the tag `v1.0.0` of https://github.com/dracor-org/dracor-mcp-evaluation.
 
 ---
 
@@ -29,13 +41,13 @@ It includes:
 - Commentary notes by the researchers
 - References to the evaluation criteria used in the paper (answer correctness, tool-call efficiency, tool-use reliability)
 
-These materials form the empirical basis for Chapter 4 of the article.
+These materials form the empirical basis for Section 4 of the article.
 
 ---
 
 ## Automated Evaluation ([chapter_05_automated_evaluation](chapter_05_automated_evaluation))
 
-This section contains the full documentation of the **automated evaluation pipeline (autoEva)** described in Chapter 5.
+This section contains the full documentation of the **automated evaluation pipeline (autoEva)** described in Section 5.
 
 ### Automated Evaluation Contents
 
@@ -52,13 +64,13 @@ This section contains the full documentation of the **automated evaluation pipel
 - `results/`  
   Model outputs for the two tested LLMs (Claude Sonnet-4, Haiku-4-5).
 
+- `results_validated/`  
+  Validated tool chains and efficiency metrics (Tool-Call Complexity, Absurdity, Error Rate) per run for the two tested LLMs (Claude Sonnet-4, Haiku-4-5). Basis for Section 5.2.2.
+
 - `results_analysed/`  
-  Efficiency evaluation results for the two tested LLMs (Claude Sonnet-4, Haiku-4-5) that were derived from the `results/`. Corresponds to 5.2 in the paper.
+  Aggregated analysis results derived from `results/` and `results_validated/`. Corresponds to Sections 5.2.1 (correctness) and 5.2.3 (reliability, Gini impurity).
   - `results_analysed/tables/` — tabular data used for the evaluation
   - `results_analysed/images/` — plots and diagrams used in the article
-
--  `results_validated` 
-  Reliability evaluation data for the two tested LLMs (Claude Sonnet-4, Haiku-4-5). This is the data used for the evaluation in part 5.2.3 in the paper.
 
 - `notebooks/`  
   Evaluation and validation notebooks used during analysis.
@@ -126,5 +138,5 @@ Due to rapid changes in LLM tooling, exact reproduction may require version alig
 
 ## License
 
-Unless stated otherwise, documentation and code in this folder are released under **CC BY 4.0**.
+Code (scripts, notebooks, `pyproject.toml`, `uv.lock`) is released under the MIT License; all documentation, data, results, and figures under the Creative Commons Attribution 4.0 International License (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
 

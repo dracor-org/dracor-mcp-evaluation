@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article below."
+title: "dracor-mcp-evaluation: Documentation and Data for “Agentic DraCor”"
+type: dataset
+version: v1.0.0
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/dracor-org/dracor-mcp-evaluation"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25464046
+authors: &authors
+  - {family-names: Trilcke, given-names: Peer, orcid: "https://orcid.org/0000-0002-1421-4320"}
+  - {family-names: Börner, given-names: Ingo, orcid: "https://orcid.org/0000-0001-8294-2541"}
+  - {family-names: Sluyter-Gäthje, given-names: Henny, orcid: "https://orcid.org/0000-0003-2969-3237"}
+  - {family-names: Skorinkin, given-names: Daniil, orcid: "https://orcid.org/0000-0002-1845-9974"}
+  - {family-names: Fischer, given-names: Frank, orcid: "https://orcid.org/0000-0003-2419-6629"}
+  - {family-names: Milling, given-names: Carsten, orcid: "https://orcid.org/0000-0003-0553-7512"}
+preferred-citation:
+  type: article
+  title: "Agentic DraCor. Implementing and Evaluating MCP-Enabled Tool-Use for Humanities Data"
+  authors: *authors
+  journal: "Journal of Computational Literary Studies"
+  volume: 6
+  issue: 2
+  year: 2027
+  doi: 10.48694/jcls.6215
